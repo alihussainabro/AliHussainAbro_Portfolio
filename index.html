@@ -1,94 +1,61 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of Ali Hussain Abro, IT student and Full Stack Web Developer.">
-  <title>Ali Hussain Abro | Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ali Hussain Abro — Full Stack Web Developer and IT student.">
+<title>Ali Hussain Abro | Full Stack Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="header">
-    <nav class="nav container">
-      <a class="brand" href="#home">Ali<span>.</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <div class="nav-links" id="navLinks">
-        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
-      </div>
-    </nav>
-  </header>
+<header class="header"><nav class="nav container">
+<a class="logo" href="#home">Ali<span>.</span></a>
+<button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<div class="nav-links"><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#resume">Resume</a><a href="#contact" class="nav-cta">Contact</a></div>
+</nav></header>
+<main>
+<section id="home" class="hero"><div class="container hero-grid"><div>
+<p class="eyebrow">IT STUDENT · FULL STACK WEB DEVELOPER</p>
+<h1>Hi, I'm <span>Ali Hussain Abro</span></h1><h2>I build modern websites and web applications.</h2>
+<p class="lead">A passionate developer focused on creating practical, responsive and user-friendly digital experiences with clean design and reliable functionality.</p>
+<div class="hero-actions"><a class="btn primary" href="#projects">Explore Projects</a><a class="btn secondary" href="#contact">Get in Touch</a><a class="btn secondary" href="Ali_Hussain_Abro_CV.pdf" download>Download CV ↓</a></div>
+<div class="hero-meta"><span>3rd Year · BS Information Technology</span><span>Roll No. 13</span></div>
+</div><div class="hero-card"><div class="orb"></div><div class="code-window"><div class="dots">● ● ●</div><pre><span>const</span> developer = {
+  name: <b>"Ali Hussain Abro"</b>,
+  role: <b>"Full Stack Developer"</b>,
+  focus: <b>"Web Development"</b>,
+  mindset: <b>"Always Learning"</b>
+};</pre><div class="code-footer">Building ideas into digital solutions <span>✦</span></div></div></div></div></section>
+<section id="about" class="section container"><p class="eyebrow">INTRODUCTION</p><h2 class="section-title">About <span>Me</span></h2>
+<div class="about-grid"><p class="section-copy">I am Ali Hussain Abro, an Information Technology student at the University of Sindh, Jamshoro, and a freelance full stack web developer. I have 4+ years of practical experience working with web technologies, developing responsive interfaces, database-driven applications and e-commerce solutions. I enjoy solving real-world problems and continuously improving my technical skills.</p>
+<div class="info-panel"><div><small>University</small><strong>University of Sindh, Jamshoro</strong></div><div><small>Program</small><strong>BS Information Technology</strong></div><div><small>Academic Year</small><strong>3rd Year · Batch 2024 Evening</strong></div><div><small>Roll Number</small><strong>13</strong></div></div></div></section>
+<section class="section alt"><div class="container"><p class="eyebrow">MY DIRECTION</p><h2 class="section-title">Career <span>Objective</span></h2><p class="section-copy narrow">To grow as a skilled full stack developer by building secure, scalable and user-focused web applications, contributing to meaningful software projects, and continuously learning modern technologies while delivering quality solutions to clients and teams.</p></div></section>
+<section id="education" class="section container"><p class="eyebrow">ACADEMIC BACKGROUND</p><h2 class="section-title">My <span>Education</span></h2><div class="timeline"><article class="timeline-item"><span class="timeline-dot"></span><div class="project-card"><span class="tag">Currently Studying</span><h3>BS Information Technology</h3><p>University of Sindh, Jamshoro</p><p class="muted">Batch 2024 · Evening · 3rd Year</p></div></article></div></section>
+<section id="skills" class="section alt"><div class="container"><p class="eyebrow">WHAT I WORK WITH</p><h2 class="section-title">Technical <span>Skills</span></h2><div class="skill-grid">
+<div class="skill-card"><h3>Backend</h3><p>PHP · Laravel · MySQL</p></div><div class="skill-card"><h3>Frontend</h3><p>HTML5 · CSS3 · JavaScript · jQuery</p></div><div class="skill-card"><h3>UI Frameworks</h3><p>Bootstrap · Tailwind CSS</p></div><div class="skill-card"><h3>Mobile Development</h3><p>Flutter · Dart</p></div><div class="skill-card"><h3>Databases</h3><p>MySQL · phpMyAdmin</p></div>
+</div></div></section>
+<section id="projects" class="section container"><p class="eyebrow">SELECTED WORK</p><h2 class="section-title">Featured <span>Projects</span></h2><div class="project-grid">
+<article class="project-card"><span class="tag">Travel Platform</span><h3>TravelScravel</h3><p>A travel aggregator project focused on bringing travel search and booking workflows together in one platform.</p><p class="stack">Laravel · PHP · MySQL · JavaScript</p><a class="text-link" href="https://test.travelscravel.com/" target="_blank" rel="noopener">Visit Project ↗</a></article>
+<article class="project-card"><span class="tag">Service Marketplace</span><h3>Kwikly Services</h3><p>A service-booking platform connecting customers and freelancers, with role-based experiences and booking workflows.</p><p class="stack">Core PHP · MySQL · JavaScript</p><a class="text-link" href="https://kwikly-services.com/" target="_blank" rel="noopener">Visit Project ↗</a></article>
+<article class="project-card"><span class="tag">E-commerce</span><h3>ZioPure</h3><p>A Shopify storefront project involving product organization, store presentation and product customization.</p><p class="stack">Shopify · E-commerce · Store Customization</p><a class="text-link" href="https://ziopure.com/" target="_blank" rel="noopener">Visit Project ↗</a></article>
+<article class="project-card"><span class="tag">Business Website</span><h3>DCS CONDUITE</h3><p>A business website project focused on presenting services and providing visitors with a clear online experience.</p><p class="stack">Web Development · Responsive UI</p><a class="text-link" href="https://dcsconduite.fr/" target="_blank" rel="noopener">Visit Project ↗</a></article>
+</div></section>
+<section class="section alt"><div class="container"><p class="eyebrow">HOW I SOLVE PROBLEMS</p><h2 class="section-title">Project <span>Case Study</span></h2><div class="case-card"><span class="tag">Kwikly Services</span><h3>One platform, two user experiences</h3><p><b>Challenge:</b> Customers and freelancers need different actions while using the same service platform.</p><p><b>Approach:</b> Implemented role-aware dashboard navigation and booking-related workflows so each account type can access the relevant parts of the application.</p><p><b>Technologies:</b> Core PHP, MySQL, JavaScript.</p></div></div></section>
+<section id="experience" class="section container"><p class="eyebrow">PROFESSIONAL JOURNEY</p><h2 class="section-title">Experience & <span>Achievements</span></h2>
+<div class="two-col"><div class="project-card"><h3>Freelance Web Developer</h3><p class="muted">4+ years practical experience</p><p>Working on website development, web application features, database integration, responsive interfaces and client-focused improvements.</p></div></div>
+<div class="achievement-grid"><div class="achievement"><strong>Level 2</strong><span>Fiverr Seller</span></div><div class="achievement"><strong>2×</strong><span>Developer of the Month</span></div></div></section>
+<section class="section container"><p class="eyebrow">PROFESSIONAL LINKS</p><h2 class="section-title">Find Me <span>Online</span></h2><div class="links-grid">
+<a class="link-card" href="https://github.com/alihussainabro/" target="_blank" rel="noopener"><b>GitHub</b><span>View my GitHub profile ↗</span></a>
+<a class="link-card" href="https://www.linkedin.com/in/ali-hussain-abro-1b694725b/" target="_blank" rel="noopener"><b>LinkedIn</b><span>Connect professionally ↗</span></a>
+<a class="link-card" href="mailto:alihussainabro73@gmail.com"><b>Email</b><span>alihussainabro73@gmail.com</span></a></div></section>
 
-  <main>
-    <section class="hero container" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="dot"></span> IT STUDENT · WEB DEVELOPER</p>
-        <h1>Hi, I'm <span>Ali Hussain Abro.</span></h1>
-        <h2>I build clean, useful digital experiences.</h2>
-        <p class="intro">I'm a Full Stack Web Developer and IT student who enjoys turning ideas into responsive websites and practical web applications.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#projects">View my work <span>↗</span></a>
-          <a class="button secondary" href="#contact">Get in touch</a>
-        </div>
-        <div class="student-meta">
-          <span>IT · 3rd Year</span><i></i><span>Roll No. 13</span>
-        </div>
-      </div>
-      <div class="hero-art" aria-label="Decorative initials AH">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="initials">AH<span>.</span></div>
-        <div class="floating-tag tag-top">HTML · CSS · JS</div>
-        <div class="floating-tag tag-bottom">Build. Learn. Improve.</div>
-      </div>
-    </section>
-
-    <section class="section container" id="about">
-      <div class="section-heading"><p class="eyebrow">01 / ABOUT ME</p><h2>A little about <span>me</span></h2></div>
-      <div class="about-card">
-        <p>I'm Ali Hussain Abro, an IT student currently in my third year and a web developer with 4+ years of practical experience. I work across frontend and backend development, with a focus on PHP, Laravel, and MySQL.</p>
-        <p>I enjoy creating modern, responsive interfaces and building web solutions that are simple to use, reliable, and purposeful. I'm always interested in learning new technologies and improving my craft.</p>
-        <div class="about-facts">
-          <div><strong>3rd Year</strong><span>IT Department</span></div>
-          <div><strong>4+ Years</strong><span>Development experience</span></div>
-          <div><strong>Full Stack</strong><span>Web development</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section container" id="skills">
-      <div class="section-heading"><p class="eyebrow">02 / WHAT I USE</p><h2>Skills & <span>technologies</span></h2></div>
-      <div class="skills-grid">
-        <div class="skill-card"><span class="skill-icon">⌘</span><h3>Frontend</h3><p>HTML5, CSS3, JavaScript, jQuery, Bootstrap, Tailwind CSS</p></div>
-        <div class="skill-card"><span class="skill-icon">⚙</span><h3>Backend</h3><p>PHP, Laravel</p></div>
-        <div class="skill-card"><span class="skill-icon">▤</span><h3>Database</h3><p>MySQL</p></div>
-        <div class="skill-card"><span class="skill-icon">✦</span><h3>Other development</h3><p>Flutter, Android & iOS app development</p></div>
-      </div>
-    </section>
-
-    <section class="section container" id="projects">
-      <div class="section-heading"><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects I've <span>worked on</span></h2></div>
-      <div class="projects-grid">
-        <article class="project-card"><div class="project-top"><span>01</span><span class="project-type">Travel platform</span></div><h3><a class="project-link" href="https://test.travelscravel.com/" target="_blank" rel="noopener noreferrer">TravelScravel ↗</a></h3><p>A travel aggregator project focused on bringing travel search and booking experiences together.</p><div class="chips"><span>Laravel</span><span>PHP</span><span>MySQL</span></div></article>
-        <article class="project-card"><div class="project-top"><span>02</span><span class="project-type">Booking platform</span></div><h3><a class="project-link" href="https://kwikly-services.com/" target="_blank" rel="noopener noreferrer">Kwikly Services ↗</a></h3><p>A service booking platform with customer and freelancer workflows in a shared dashboard.</p><div class="chips"><span>PHP</span><span>MySQL</span><span>JavaScript</span></div></article>
-        <article class="project-card"><div class="project-top"><span>03</span><span class="project-type">Business website</span></div><h3><a class="project-link" href="https://dcsconduite.fr/" target="_blank" rel="noopener noreferrer">DCS CONDUITE ↗</a></h3><p>A website project for a driving school, designed to present services and key information clearly.</p><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
-        <article class="project-card"><div class="project-top"><span>04</span><span class="project-type">E-commerce</span></div><h3><a class="project-link" href="https://ziopure.com/" target="_blank" rel="noopener noreferrer">ZioPure ↗</a></h3><p>A Shopify store setup and customization project with product and storefront work.</p><div class="chips"><span>Shopify</span><span>E-commerce</span><span>UI</span></div></article>
-      </div>
-    </section>
-
-    <section class="contact-section" id="contact">
-      <div class="container contact-inner">
-        <div><p class="eyebrow">04 / CONTACT</p><h2>Have a project or idea?<br><span>Let's connect.</span></h2><p class="contact-copy">I'm always open to discussing web development, collaboration, and new learning opportunities.</p></div>
-        <a class="button primary" href="mailto:your-email@example.com">Email me <span>↗</span></a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer container">
-    <div><a class="brand" href="#home">Ali<span>.</span></a><p>Ali Hussain Abro · IT 3rd Year · Roll No. 13</p></div>
-    <p>© <span id="year"></span> Ali Hussain Abro. Built with HTML, CSS & JavaScript.</p>
-  </footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<section id="resume" class="section alt"><div class="container">
+<p class="eyebrow">MY RESUME</p><h2 class="section-title">Download My <span>CV</span></h2>
+<p class="section-copy narrow">View or download my current professional CV in PDF format.</p>
+<a class="btn primary" href="Ali_Hussain_Abro_CV.pdf" target="_blank" rel="noopener">View CV ↗</a>
+<a class="btn secondary" href="Ali_Hussain_Abro_CV.pdf" download>Download CV ↓</a>
+</div></section>
+<section id="contact" class="section contact"><div class="container"><p class="eyebrow">LET'S CONNECT</p><h2 class="section-title">Have a project in <span>mind?</span></h2><p class="section-copy narrow">I'm open to discussing web development opportunities, collaborations and interesting projects.</p><a class="btn primary" href="mailto:alihussainabro73@gmail.com">Send Me an Email</a></div></section>
+</main><footer class="footer"><div class="container"><span>© <span id="year"></span> Ali Hussain Abro</span><span>Designed & developed with care.</span></div></footer>
+<script src="script.js"></script></body></html>
